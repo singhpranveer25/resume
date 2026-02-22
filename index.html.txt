@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pranveer Singh | Resume</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>Pranveer Singh</h1>
+    <p class="tagline">Student | Entrepreneur | Learner</p>
+</header>
+
+<nav>
+    <a href="#about">About</a> |
+    <a href="#education">Education</a> |
+    <a href="#projects">Projects</a> |
+    <a href="#skills">Skills</a> |
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am a student from Lucknow. I run a small business called MK Furnishing and am building a brand named Drapelle.</p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <ul>
+        <li>Business Studies – Ongoing</li>
+        <li>Higher Secondary – 2024</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+        <h3>Resume Website</h3>
+        <p>Created using HTML and CSS as a student assignment.</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML – Beginner</li>
+        <li>CSS – Beginner</li>
+        <li>Basic JavaScript – Beginner</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: pranveer@example.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Pranveer Singh</p>
+</footer>
+
+</body>
+</html>
